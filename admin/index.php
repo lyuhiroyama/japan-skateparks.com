@@ -15,6 +15,15 @@ $parks = db()->query("
     ORDER BY s.name ASC
 ")->fetch_all(MYSQLI_ASSOC);
 
+// Pending submissions count — surface in admin header so it's discoverable.
+$pending_submissions = 0;
+try {
+    $pending_submissions = (int) db()->query("SELECT COUNT(*) FROM submissions WHERE status='pending'")
+                                       ->fetch_row()[0];
+} catch (Throwable $e) {
+    // submissions table may not exist yet (migration not run) — silently ignore.
+}
+
 $page_title = 'Admin — Manage Skateparks';
 require_once __DIR__ . '/../includes/header.php';
 ?>
@@ -24,6 +33,9 @@ require_once __DIR__ . '/../includes/header.php';
     <nav>
         <a href="<?= BASE_URL ?>/index.php">← View Site</a>
         <a href="<?= BASE_URL ?>/admin/add.php">+ Add Skatepark</a>
+        <a href="<?= BASE_URL ?>/admin/submissions.php">
+            📥 Submissions<?= $pending_submissions > 0 ? ' (' . $pending_submissions . ')' : '' ?>
+        </a>
     </nav>
 </div>
 
