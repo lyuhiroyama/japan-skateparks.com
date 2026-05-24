@@ -136,7 +136,7 @@ $current_page = basename($_SERVER['PHP_SELF'], '.php');
         <div class="sidebar-portlet">
             <h3><?= __('sidebar_tools') ?></h3>
             <ul>
-                <li><a href="<?= BASE_URL ?>/admin/add.php"><?= __('sidebar_add_skatepark') ?></a></li>
+                <li><a href="<?= BASE_URL ?>/submit.php?type=new"><?= __('sidebar_add_skatepark') ?></a></li>
             </ul>
         </div>
 

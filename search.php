@@ -134,7 +134,7 @@ require_once __DIR__ . '/includes/header.php';
     <span>
         <?= __('no_skateparks_found') ?><?= $q ? ' ' . __('matching') . ' "<strong>' . htmlspecialchars($q) . '</strong>"' : '' ?>.
         <?php if ($q): ?>
-        <?= __('try_different') ?> <a href="<?= BASE_URL ?>/admin/add.php"><?= __('add_this_skatepark') ?></a>.
+        <?= __('try_different') ?> <a href="<?= BASE_URL ?>/submit.php?type=new"><?= __('add_this_skatepark') ?></a>.
         <?php endif; ?>
     </span>
 </div>

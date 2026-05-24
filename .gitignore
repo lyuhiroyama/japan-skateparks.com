@@ -1,12 +1,20 @@
 # Database credentials — never commit real config
 config/db.php
 
+# Site / SMTP credentials — never commit real config
+config/site.php
+
 # Uploaded files
 uploads/
 
 # Skatepark images (uploaded separately to VPS via scp)
 images/skateparks/*
 !images/skateparks/.gitkeep
+
+# User-submitted images (moderation queue)
+images/submissions/*
+!images/submissions/.gitkeep
+!images/submissions/.htaccess
 
 # OS junk
 .DS_Store

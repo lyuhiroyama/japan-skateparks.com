@@ -1,0 +1,7 @@
+# Belt-and-suspenders: this directory only ever holds static image files
+# (uploaded by the public moderation queue). Refuse to execute anything as code.
+php_flag engine off
+
+<FilesMatch "\.(php|phtml|phar|pl|py|cgi|sh)$">
+    Require all denied
+</FilesMatch>

@@ -52,7 +52,7 @@ require_once __DIR__ . '/includes/header.php';
     <div class="notice-body">
         <p class="notice-main"><?= __('welcome_notice') ?>
         <?= __('welcome_park_count', $total_parks, $total_prefs) ?>
-        <a href="<?= BASE_URL ?>/admin/add.php"><?= __('help_grow') ?></a> <?= __('help_grow_suffix') ?></p>
+        <a href="<?= BASE_URL ?>/submit.php?type=new"><?= __('help_grow') ?></a> <?= __('help_grow_suffix') ?></p>
         <p class="notice-disclaimer"><?= __('welcome_disclaimer') ?></p>
     </div>
 </div>
@@ -167,7 +167,7 @@ require_once __DIR__ . '/includes/header.php';
         <p><?= __('about_p1') ?></p>
         <p><?= __('about_p2') ?></p>
         <p><?= __('about_p3') ?></p>
-        <p><a href="<?= BASE_URL ?>/admin/add.php"><?= __('contribute_skatepark') ?></a> | <a href="<?= BASE_URL ?>/search.php"><?= __('browse_all_articles') ?></a></p>
+        <p><a href="<?= BASE_URL ?>/submit.php?type=new"><?= __('contribute_skatepark') ?></a> | <a href="<?= BASE_URL ?>/search.php"><?= __('browse_all_articles') ?></a></p>
     </div>
 </div>
 

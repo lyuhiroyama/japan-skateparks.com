@@ -852,6 +852,7 @@ a.new { color: var(--color-link-red); }
 .form-group input[type=url],
 .form-group input[type=number],
 .form-group input[type=tel],
+.form-group input[type=email],
 .form-group select,
 .form-group textarea {
     width: 100%;

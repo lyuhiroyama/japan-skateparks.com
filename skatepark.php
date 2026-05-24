@@ -23,7 +23,7 @@ if (!$sp) {
     require_once __DIR__ . '/includes/header.php';
     echo '<h1 class="article-title">' . __('not_found_title') . '</h1>';
     echo '<p>' . sprintf(__('not_found_text'), htmlspecialchars($slug)) . '</p>';
-    echo '<p><a href="' . BASE_URL . '/index.php">' . __('not_found_return') . '</a> or <a href="' . BASE_URL . '/admin/add.php">' . __('not_found_add') . '</a>.</p>';
+    echo '<p><a href="' . BASE_URL . '/index.php">' . __('not_found_return') . '</a> or <a href="' . BASE_URL . '/submit.php?type=new">' . __('not_found_add') . '</a>.</p>';
     require_once __DIR__ . '/includes/footer.php';
     exit;
 }
@@ -66,7 +66,7 @@ require_once __DIR__ . '/includes/header.php';
 <!-- Page tabs (Wikipedia style) -->
 <div class="page-tabs" style="margin-bottom: .8rem;">
     <span class="page-tab active"><?= __('tab_article') ?></span>
-    <a class="page-tab" href="<?= BASE_URL ?>/admin/edit.php?id=<?= $sp['id'] ?>"><?= __('tab_edit') ?></a>
+    <a class="page-tab" href="<?= BASE_URL ?>/submit.php?type=edit&id=<?= $sp['id'] ?>"><?= __('suggest_edit') ?></a>
     <a class="page-tab" href="<?= BASE_URL ?>/prefecture.php?name=<?= urlencode($sp['prefecture']) ?>"><?= htmlspecialchars($sp['prefecture']) ?></a>
 </div>
 
@@ -317,7 +317,7 @@ require_once __DIR__ . '/includes/header.php';
 <!-- Edit link -->
 <p style="font-size:.78rem;color:#999;margin-top:.8rem;">
     <?= __('last_updated') ?> <?= date('j F Y', strtotime($sp['updated_at'])) ?> ·
-    <a href="<?= BASE_URL ?>/admin/edit.php?id=<?= $sp['id'] ?>"><?= __('edit_article') ?></a>
+    <a href="<?= BASE_URL ?>/submit.php?type=edit&id=<?= $sp['id'] ?>"><?= __('suggest_edit') ?></a>
 </p>
 
 <?php require_once __DIR__ . '/includes/footer.php'; ?>
