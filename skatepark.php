@@ -189,7 +189,26 @@ require_once __DIR__ . '/includes/header.php';
     if (!empty(trim($sp['opening_hours'] . $sp['admission_fee']))) {
         $sections[] = ['id' => 'access', 'title' => __('section_access')];
     }
-    if (!empty($nearby)) $sections[] = ['id' => 'see-also', 'title' => __('section_see_also')];
+
+    // Parse media_links: one per line, "Label | URL". URL-only lines also work.
+    $media_items = [];
+    if (!empty($sp['media_links'])) {
+        foreach (preg_split('/\r\n|\r|\n/', $sp['media_links']) as $line) {
+            $line = trim($line);
+            if ($line === '') continue;
+            if (strpos($line, '|') !== false) {
+                [$label, $url] = array_map('trim', explode('|', $line, 2));
+            } else {
+                $label = $line;
+                $url   = $line;
+            }
+            if ($url === '') continue;
+            $media_items[] = ['label' => $label !== '' ? $label : $url, 'url' => $url];
+        }
+    }
+
+    if (!empty($media_items)) $sections[] = ['id' => 'media-links', 'title' => __('section_media_links')];
+    if (!empty($nearby))      $sections[] = ['id' => 'see-also',    'title' => __('section_see_also')];
     ?>
     <?php if (count($sections) >= 3): ?>
     <div class="toc">
@@ -283,6 +302,18 @@ require_once __DIR__ . '/includes/header.php';
         </tr>
         <?php endif; ?>
     </table>
+    <?php endif; ?>
+
+    <!-- ============================================================
+         MEDIA & LINKS
+         ============================================================ -->
+    <?php if (!empty($media_items)): ?>
+    <h2 id="media-links"><?= __('section_media_links') ?></h2>
+    <ul>
+        <?php foreach ($media_items as $m): ?>
+        <li><a href="<?= htmlspecialchars($m['url']) ?>" target="_blank" rel="noopener"><?= htmlspecialchars($m['label']) ?></a></li>
+        <?php endforeach; ?>
+    </ul>
     <?php endif; ?>
 
     <!-- ============================================================

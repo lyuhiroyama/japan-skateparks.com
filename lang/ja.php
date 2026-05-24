@@ -90,6 +90,7 @@ return [
     'section_history'            => '歴史',
     'section_facilities'         => '施設',
     'section_access'             => 'アクセスと料金',
+    'section_media_links'        => 'メディア',
     'section_see_also'           => '関連項目',
 
     // skatepark.php — access table
