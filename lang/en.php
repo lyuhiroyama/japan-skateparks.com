@@ -35,7 +35,7 @@ return [
     // index.php — notice
     'welcome_notice'             => 'Welcome to <strong>Japan Skateparks Wikipedia</strong>, a directory of skateparks across Japan.',
     'welcome_park_count'         => 'We currently have <strong>%d</strong> skatepark articles covering <strong>%d</strong> prefectures.',
-    'welcome_disclaimer'         => 'Like Wikipedia, articles here are community-written and may contain mistakes. If you notice an error, we welcome corrections — a dedicated way to submit them is coming soon.',
+    'welcome_disclaimer'         => 'This is an early-stage directory of skateparks across Japan. Articles are compiled from public sources and may contain mistakes. If you notice an error, click <strong>Suggest an edit</strong> on any article to send us a correction.',
     'help_grow'                  => 'Help us grow',
     'help_grow_suffix'           => 'by adding a skatepark near you.',
 
@@ -59,9 +59,7 @@ return [
 
     // index.php — about
     'about_title'                => '📖 About Japan Skateparks Wikipedia',
-    'about_p1'                   => '<strong>Japan Skateparks Wikipedia</strong> is a community-driven directory documenting skateparks across Japan. Our goal is to compile comprehensive, accurate information about each facility — from Olympic-grade venues to neighbourhood DIY spots.',
-    'about_p2'                   => 'All information is to-be community-contributed. Whether you are planning a skate trip, looking for a local park, or interested in the history of skateboarding infrastructure in Japan, this is your reference.',
-    'about_p3'                   => 'Skateboarding was added to the Olympic programme at the <strong>Tokyo 2020 Games</strong>, marking a milestone for the sport in Japan. Since then, investment in skateboarding infrastructure has grown significantly across the country.',
+    'about_p1'                   => '<strong>Japan Skateparks Wikipedia</strong> is a Wikipedia-style directory documenting skateparks across Japan — from Olympic-grade venues to neighbourhood DIY spots. The goal is to compile comprehensive, accurate information about each facility in one place.',
     'contribute_skatepark'       => 'Contribute a skatepark',
     'browse_all_articles'        => 'Browse all skateparks',
 

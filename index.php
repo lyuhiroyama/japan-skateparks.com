@@ -165,8 +165,6 @@ require_once __DIR__ . '/includes/header.php';
     <div class="main-box-header"><?= __('about_title') ?></div>
     <div class="main-box-body">
         <p><?= __('about_p1') ?></p>
-        <p><?= __('about_p2') ?></p>
-        <p><?= __('about_p3') ?></p>
         <p><a href="<?= BASE_URL ?>/submit.php?type=new"><?= __('contribute_skatepark') ?></a> | <a href="<?= BASE_URL ?>/search.php"><?= __('browse_all_articles') ?></a></p>
     </div>
 </div>
