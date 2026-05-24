@@ -136,7 +136,8 @@ INSERT INTO tags (name, slug) VALUES
 ('Park', 'park'),
 ('Beginner Friendly', 'beginner-friendly'),
 ('Professional', 'professional'),
-('Public', 'public');
+('Public', 'public'),
+('Defunct', 'defunct');
 
 INSERT INTO skateparks (slug, name, name_ja, prefecture_id, city, address, description, history, facilities, surface_type, park_type, opening_hours, closed_days, admission_fee, website, latitude, longitude, image_url, featured) VALUES
 
