@@ -1,0 +1,29 @@
+<?php
+// ============================================================
+// Site / mail configuration
+// Copy to config/site.php and fill in your values.
+// Real file is gitignored.
+// ============================================================
+//
+// To get a Gmail "app password":
+//   1. Enable 2-Step Verification on your Google account.
+//   2. Visit https://myaccount.google.com/apppasswords
+//   3. Generate a password for "Mail / Other (Japan Skateparks)".
+//   4. Paste the 16-character password into SMTP_PASS below.
+//
+// Notifications are best-effort: if SMTP fails, the submission
+// still saves to the database. The admin queue is the source of truth.
+
+return [
+    // Where notification emails are sent (your inbox).
+    'admin_email'    => 'you@example.com',
+
+    // Set SMTP_USER and SMTP_PASS to enable email notifications.
+    // Leave SMTP_USER empty to disable email entirely (queue still works).
+    'smtp_host'      => 'smtp.gmail.com',
+    'smtp_port'      => 587,
+    'smtp_user'      => '',                // your Gmail address
+    'smtp_pass'      => '',                // 16-char Google app password
+    'smtp_from'      => '',                // usually same as smtp_user
+    'smtp_from_name' => 'Japan Skateparks',
+];
