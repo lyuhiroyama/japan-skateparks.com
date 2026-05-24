@@ -11,7 +11,6 @@
         <a href="<?= BASE_URL ?>/prefecture.php"><?= __('footer_links_prefs') ?></a>
         <a href="<?= BASE_URL ?>/category.php"><?= __('footer_links_cats') ?></a>
         <a href="<?= BASE_URL ?>/search.php"><?= __('footer_links_all') ?></a>
-        <a href="<?= BASE_URL ?>/admin/index.php"><?= __('footer_links_admin') ?></a>
     </div>
     <p>
         🛹 <strong><?= __('site_name') ?></strong> — <?= __('site_tagline') ?><br>
