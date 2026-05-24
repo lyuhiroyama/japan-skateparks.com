@@ -55,7 +55,6 @@ $current_page = basename($_SERVER['PHP_SELF'], '.php');
             <a href="<?= BASE_URL ?>/index.php<?= $GLOBALS['current_lang'] !== 'en' ? '?lang=' . $GLOBALS['current_lang'] : '' ?>"><?= __('nav_main_page') ?></a>
             <a href="<?= BASE_URL ?>/prefecture.php<?= $GLOBALS['current_lang'] !== 'en' ? '?lang=' . $GLOBALS['current_lang'] : '' ?>"><?= __('nav_prefectures') ?></a>
             <a href="<?= BASE_URL ?>/category.php<?= $GLOBALS['current_lang'] !== 'en' ? '?lang=' . $GLOBALS['current_lang'] : '' ?>"><?= __('nav_categories') ?></a>
-            <a href="<?= BASE_URL ?>/admin/index.php"><?= __('nav_admin') ?></a>
         </nav>
         <span class="lang-switcher">
             <a href="<?= lang_url('en') ?>" class="<?= $GLOBALS['current_lang'] === 'en' ? 'lang-active' : '' ?>">EN</a>

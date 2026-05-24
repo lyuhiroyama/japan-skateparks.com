@@ -10,7 +10,6 @@ return [
     'nav_main_page'              => 'Main Page',
     'nav_prefectures'            => 'Prefectures',
     'nav_categories'             => 'Categories',
-    'nav_admin'                  => 'Admin',
     'search_placeholder'         => 'Search skateparks…',
     'search_button'              => 'Search',
 
@@ -29,7 +28,6 @@ return [
     'footer_links_prefs'         => 'Prefectures',
     'footer_links_cats'          => 'Categories',
     'footer_links_all'           => 'All Skateparks',
-    'footer_links_admin'         => 'Admin',
     'footer_content_note'        => 'Content is freely available. Data contributed by the skating community.',
 
     // index.php — notice

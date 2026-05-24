@@ -10,7 +10,6 @@ return [
     'nav_main_page'              => 'メインページ',
     'nav_prefectures'            => '都道府県',
     'nav_categories'             => 'カテゴリー',
-    'nav_admin'                  => '管理',
     'search_placeholder'         => 'スケートパークを検索…',
     'search_button'              => '検索',
 
@@ -29,7 +28,6 @@ return [
     'footer_links_prefs'         => '都道府県',
     'footer_links_cats'          => 'カテゴリー',
     'footer_links_all'           => '全スケートパーク',
-    'footer_links_admin'         => '管理',
     'footer_content_note'        => 'コンテンツは無料で利用できます。データはスケートボードコミュニティによって提供されています。',
 
     // index.php — notice
