@@ -42,6 +42,7 @@ CREATE TABLE IF NOT EXISTS skateparks (
     latitude DECIMAL(10,8),
     longitude DECIMAL(11,8),
     image_url VARCHAR(255),
+    media_links TEXT,
     featured TINYINT(1) DEFAULT 0,
     created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
     updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,

@@ -90,6 +90,7 @@ return [
     'section_history'            => 'History',
     'section_facilities'         => 'Facilities',
     'section_access'             => 'Access and Fees',
+    'section_media_links'        => 'Media & Links',
     'section_see_also'           => 'See Also',
 
     // skatepark.php — access table

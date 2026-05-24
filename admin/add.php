@@ -11,7 +11,7 @@ $data   = [
     'opening_hours' => '', 'closed_days' => '', 'closed_days_ja' => '',
     'admission_fee' => '', 'admission_fee_ja' => '',
     'website' => '', 'phone' => '', 'latitude' => '', 'longitude' => '',
-    'image_url' => '', 'featured' => 0,
+    'image_url' => '', 'media_links' => '', 'featured' => 0,
 ];
 
 $prefectures = db()->query("SELECT id, name, name_ja FROM prefectures ORDER BY name")->fetch_all(MYSQLI_ASSOC);
@@ -59,8 +59,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                  description, description_ja, history, history_ja,
                  facilities, facilities_ja, surface_type, surface_type_ja, park_type,
                  opening_hours, closed_days, closed_days_ja, admission_fee, admission_fee_ja,
-                 website, phone, latitude, longitude, image_url, featured)
-            VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+                 website, phone, latitude, longitude, image_url, media_links, featured)
+            VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
         ", [
             $data['slug'],
             $data['name'],
@@ -89,6 +89,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             $data['latitude']  !== '' ? (float)$data['latitude']  : null,
             $data['longitude'] !== '' ? (float)$data['longitude'] : null,
             $data['image_url']         ?: null,
+            $data['media_links']       ?: null,
             (int)$data['featured'],
         ]);
         $new_id = (int) db()->insert_id;
@@ -270,6 +271,11 @@ require_once __DIR__ . '/../includes/header.php';
         <div class="form-group full-width">
             <label for="image_url">Image URL</label>
             <input type="text" id="image_url" name="image_url" value="<?= htmlspecialchars($data['image_url']) ?>" placeholder="e.g. /images/skateparks/sumida_skatepark.jpg or https://…">
+        </div>
+        <div class="form-group full-width">
+            <label for="media_links">Media &amp; Links</label>
+            <textarea id="media_links" name="media_links" rows="4" placeholder="One link per line. Format: Label | URL&#10;e.g.&#10;YouTube edit by Joe | https://youtube.com/watch?v=...&#10;Instagram | https://instagram.com/yumefarmpark&#10;https://example.com/article-about-the-park"><?= htmlspecialchars($data['media_links']) ?></textarea>
+            <small style="color:#777;font-size:.75rem;">YouTube videos, Instagram pages, articles, blog posts — anything but the official website (which goes in the Website field above). One per line, format <code>Label | URL</code>. URL-only lines also work.</small>
         </div>
     </div>
 
