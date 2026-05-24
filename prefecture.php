@@ -53,7 +53,7 @@ if ($name) {
 <div class="notice-box">
     <span class="notice-icon">📭</span>
     <span><?= __('no_parks_for') ?> <?= htmlspecialchars($pref['name']) ?> <?= __('no_parks_yet') ?>
-    <a href="<?= BASE_URL ?>/admin/add.php"><?= __('add_one') ?></a></span>
+    <a href="<?= BASE_URL ?>/submit.php?type=new"><?= __('add_one') ?></a></span>
 </div>
 <?php else: ?>
 <ul class="article-list">
